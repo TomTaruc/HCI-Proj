@@ -1,0 +1,6 @@
+{
+  "name": "TheraPath",
+  "description": "A Web-Based Guidance Counseling Appointment System for Barangay Sta. Ana, Taytay, Rizal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

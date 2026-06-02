@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "DM Sans", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-green: #1E7A5A; /* Deep Wellness Green */
+  --color-brand-green-hover: #16664A; /* Dark Green */
+  --color-brand-teal: #1E7A5A;
+  --color-brand-light: #DFF3E9; /* Light Green */
+  --color-brand-bg: #F7FAF8; /* Background */
+  --color-surface-card: #ffffff;
+}
+
+@layer base {
+  * {
+    font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif !important;
+  }
+
+  body {
+    font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif !important;
+    background-color: #F7FAF8;
+    color: #1F2937;
+    @apply antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif !important;
+    @apply tracking-tight font-sans;
+  }
+}
+
+/* Custom scrollbars matching the soft theme */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background-color: #F7FAF8;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #E6EAE8;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: #DFF3E9;
+}
